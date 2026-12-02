@@ -32,7 +32,7 @@ Wareville was evacuated at **18:00 on November 30**, leaving McSkidy's workstati
 To eliminate false positives, I reviewed internal communications via the **Notice Board** and **Mail** apps on the desktop:
 * **Vihari:** Confirmed legitimate activity (recognized as *Employee of the Month*).
 * **Buzz:** Confirmed legitimate account creation/onboarding (the *new intern*).
-* **Betti Dangs (`betti_dangs` / imposter account):** Found no operational justification, notice, or email authorizing their creation or after-hours administrative activity.
+* **Betti Dangs (`betti_user` / imposter account):** Found no operational justification, notice, or email authorizing their creation or after-hours administrative activity.
 
 ### Step 5: Containment (Disabling the Rogue Account)
 1. Returned to **Local Users and Groups → Users**.
